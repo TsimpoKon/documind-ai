@@ -6,7 +6,7 @@ A private PDF question-answering workspace using React, TypeScript, FastAPI, Pos
 
 ## Application preview
 
-![DocuMind AI dashboard](dashboard%20%282%29.png)
+![DocuMind AI dashboard](dashboard.png)
 
 Screenshot captured during the offline Playwright document question-answering workflow.
 
