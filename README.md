@@ -4,6 +4,12 @@
 
 A private PDF question-answering workspace using React, TypeScript, FastAPI, PostgreSQL and pgvector.
 
+## Application preview
+
+![DocuMind AI dashboard](dashboard%20%282%29.png)
+
+Screenshot captured during the offline Playwright document question-answering workflow.
+
 ## Features
 - Account registration and JWT authentication
 - Private document library, PDF upload and deletion
